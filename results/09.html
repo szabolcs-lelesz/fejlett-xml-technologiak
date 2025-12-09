@@ -1,0 +1,438 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Kiadónkénti Legerősebb Hősök Rank Szerint</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <style>
+        
+          .global-max-hero {
+            font-weight: bold;
+            color: red;
+            font-size: 1.1em;
+          }
+        
+      </style>
+    </head>
+    <body>
+        <div class="container mt-5">
+            <h1 class="mb-4">Kiadónkénti Legmagasabb Rank-kal Rendelkező Hősök (Rank szerint rendezve)</h1>
+            <p class="small">A lista a hősök Rank értéke szerint csökkenő sorrendben van. A **piros kiemelés**
+                a globálisan legmagasabb rankkal rendelkező hőst jelöli.</p>
+            <table class="table table-bordered table-hover align-middle">
+                <thead>
+                    <tr class="table-dark">
+                        <th>Kép</th>
+                        <th>Kiadó</th>
+                        <th>Hős neve</th>
+                        <th>Számított Rank (Átlag)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/426-man-of-miracles.jpg" alt="Man of Miracles képe" style="max-height: 50px;"></td>
+                        <td>Image Comics</td>
+                        <td><span class="global-max-hero">Man of Miracles</span></td>
+                        <td>100.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/503-one-above-all.jpg" alt="One-Above-All képe" style="max-height: 50px;"></td>
+                        <td>Marvel Comics</td>
+                        <td><span class="global-max-hero">One-Above-All</span></td>
+                        <td>100.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/278-general-zod.jpg" alt="General Zod képe" style="max-height: 50px;"></td>
+                        <td>DC Comics</td>
+                        <td>General Zod</td>
+                        <td>97.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/644-superman.jpg" alt="Superman képe" style="max-height: 50px;"></td>
+                        <td>Superman Prime One-Million</td>
+                        <td>Superman</td>
+                        <td>96.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/686-vegeta.jpg" alt="Vegeta képe" style="max-height: 50px;"></td>
+                        <td>Shueisha</td>
+                        <td>Vegeta</td>
+                        <td>94.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/517-phoenix.jpg" alt="Phoenix képe" style="max-height: 50px;"></td>
+                        <td>Jean Grey</td>
+                        <td>Phoenix</td>
+                        <td>93.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/613-spectre.jpg" alt="Spectre képe" style="max-height: 50px;"></td>
+                        <td>Aztar</td>
+                        <td>Spectre</td>
+                        <td>93.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/659-thor.jpg" alt="Thor képe" style="max-height: 50px;"></td>
+                        <td>Rune King Thor</td>
+                        <td>Thor</td>
+                        <td>92.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/157-captain-marvel.jpg" alt="Captain Marvel képe" style="max-height: 50px;"></td>
+                        <td>Binary</td>
+                        <td>Captain Marvel</td>
+                        <td>88.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/697-vision.jpg" alt="Vision képe" style="max-height: 50px;"></td>
+                        <td>Anti-Vision</td>
+                        <td>Vision</td>
+                        <td>81.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/690-venompool.jpg" alt="Venompool képe" style="max-height: 50px;"></td>
+                        <td>Deadpool</td>
+                        <td>Venompool</td>
+                        <td>81.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/574-sauron.jpg" alt="Sauron képe" style="max-height: 50px;"></td>
+                        <td>J. R. R. Tolkien</td>
+                        <td>Sauron</td>
+                        <td>79.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/308-hancock.jpg" alt="Hancock képe" style="max-height: 50px;"></td>
+                        <td>Sony Pictures</td>
+                        <td>Hancock</td>
+                        <td>78.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/34-anti-venom.jpg" alt="Anti-Venom képe" style="max-height: 50px;"></td>
+                        <td>Toxin</td>
+                        <td>Anti-Venom</td>
+                        <td>78.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/265-flash-ii.jpg" alt="Flash II képe" style="max-height: 50px;"></td>
+                        <td>Black Racer</td>
+                        <td>Flash II</td>
+                        <td>76.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/687-venom.jpg" alt="Venom képe" style="max-height: 50px;"></td>
+                        <td>Anti-Venom</td>
+                        <td>Venom</td>
+                        <td>75.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/213-deadpool.jpg" alt="Deadpool képe" style="max-height: 50px;"></td>
+                        <td>Evil Deadpool</td>
+                        <td>Deadpool</td>
+                        <td>75.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/379-kang.jpg" alt="Kang képe" style="max-height: 50px;"></td>
+                        <td>Iron Lad</td>
+                        <td>Kang</td>
+                        <td>74.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/652-t-x.jpg" alt="T-X képe" style="max-height: 50px;"></td>
+                        <td>Dark Horse Comics</td>
+                        <td>T-X</td>
+                        <td>72.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/435-master-chief.jpg" alt="Master Chief képe" style="max-height: 50px;"></td>
+                        <td>Microsoft</td>
+                        <td>Master Chief</td>
+                        <td>72.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/48-atlas.jpg" alt="Atlas képe" style="max-height: 50px;"></td>
+                        <td>Goliath</td>
+                        <td>Atlas</td>
+                        <td>69.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/15-alex-mercer.jpg" alt="Alex Mercer képe" style="max-height: 50px;"></td>
+                        <td>Wildstorm</td>
+                        <td>Alex Mercer</td>
+                        <td>68.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/689-venom-iii.jpg" alt="Venom III képe" style="max-height: 50px;"></td>
+                        <td>Scorpion</td>
+                        <td>Venom III</td>
+                        <td>65.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/729-yoda.jpg" alt="Yoda képe" style="max-height: 50px;"></td>
+                        <td>George Lucas</td>
+                        <td>Yoda</td>
+                        <td>64.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/356-jean-grey.jpg" alt="Jean Grey képe" style="max-height: 50px;"></td>
+                        <td>Phoenix</td>
+                        <td>Jean Grey</td>
+                        <td>62.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/581-scorpion.jpg" alt="Scorpion képe" style="max-height: 50px;"></td>
+                        <td>Venom III</td>
+                        <td>Scorpion</td>
+                        <td>62.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/693-vindicator.jpg" alt="Vindicator képe" style="max-height: 50px;"></td>
+                        <td>Vindicator II</td>
+                        <td>Vindicator</td>
+                        <td>61.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/533-q.jpg" alt="Q képe" style="max-height: 50px;"></td>
+                        <td>Star Trek</td>
+                        <td>Q</td>
+                        <td>61.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/266-flash-iii.jpg" alt="Flash III képe" style="max-height: 50px;"></td>
+                        <td>Speed Demon</td>
+                        <td>Flash III</td>
+                        <td>60.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/577-scarlet-spider.jpg" alt="Scarlet Spider képe" style="max-height: 50px;"></td>
+                        <td>Spider-Carnage</td>
+                        <td>Scarlet Spider</td>
+                        <td>60.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/340-impulse.jpg" alt="Impulse képe" style="max-height: 50px;"></td>
+                        <td>Flash IV</td>
+                        <td>Impulse</td>
+                        <td>59.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/267-flash-iv.jpg" alt="Flash IV képe" style="max-height: 50px;"></td>
+                        <td>Impulse</td>
+                        <td>Flash IV</td>
+                        <td>58.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/416-luke-cage.jpg" alt="Luke Cage képe" style="max-height: 50px;"></td>
+                        <td>Power Man</td>
+                        <td>Luke Cage</td>
+                        <td>58.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/7-adam-monroe.jpg" alt="Adam Monroe képe" style="max-height: 50px;"></td>
+                        <td>NBC - Heroes</td>
+                        <td>Adam Monroe</td>
+                        <td>58.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/404-leonardo.jpg" alt="Leonardo képe" style="max-height: 50px;"></td>
+                        <td>IDW Publishing</td>
+                        <td>Leonardo</td>
+                        <td>57.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/707-warpath.jpg" alt="Warpath képe" style="max-height: 50px;"></td>
+                        <td>Thunderbird II</td>
+                        <td>Warpath</td>
+                        <td>56.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/454-misfit.jpg" alt="Misfit képe" style="max-height: 50px;"></td>
+                        <td>Batgirl V</td>
+                        <td>Misfit</td>
+                        <td>55.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/590-she-thing.jpg" alt="She-Thing képe" style="max-height: 50px;"></td>
+                        <td>Ms Marvel II</td>
+                        <td>She-Thing</td>
+                        <td>55.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/373-judge-dredd.jpg" alt="Judge Dredd képe" style="max-height: 50px;"></td>
+                        <td>Rebellion</td>
+                        <td>Judge Dredd</td>
+                        <td>54.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/491-nightwing.jpg" alt="Nightwing képe" style="max-height: 50px;"></td>
+                        <td>Batman II</td>
+                        <td>Nightwing</td>
+                        <td>49.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/71-batman-ii.jpg" alt="Batman II képe" style="max-height: 50px;"></td>
+                        <td>Nightwing</td>
+                        <td>Batman II</td>
+                        <td>49.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/63-batgirl.jpg" alt="Batgirl képe" style="max-height: 50px;"></td>
+                        <td>Oracle</td>
+                        <td>Batgirl</td>
+                        <td>49.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/361-jessica-jones.jpg" alt="Jessica Jones képe" style="max-height: 50px;"></td>
+                        <td>Power Woman</td>
+                        <td>Jessica Jones</td>
+                        <td>48.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/40-archangel.jpg" alt="Archangel képe" style="max-height: 50px;"></td>
+                        <td>Angel</td>
+                        <td>Archangel</td>
+                        <td>45.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/477-ms-marvel-ii.jpg" alt="Ms Marvel II képe" style="max-height: 50px;"></td>
+                        <td>She-Thing</td>
+                        <td>Ms Marvel II</td>
+                        <td>45.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/546-red-hood.jpg" alt="Red Hood képe" style="max-height: 50px;"></td>
+                        <td>Robin II</td>
+                        <td>Red Hood</td>
+                        <td>44.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/352-james-bond.jpg" alt="James Bond képe" style="max-height: 50px;"></td>
+                        <td>Titan Books</td>
+                        <td>James Bond</td>
+                        <td>44.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/310-harry-potter.jpg" alt="Harry Potter képe" style="max-height: 50px;"></td>
+                        <td>J. K. Rowling</td>
+                        <td>Harry Potter</td>
+                        <td>43.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/563-robin-iii.jpg" alt="Robin III képe" style="max-height: 50px;"></td>
+                        <td>Red Robin</td>
+                        <td>Robin III</td>
+                        <td>43.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/549-red-robin.jpg" alt="Red Robin képe" style="max-height: 50px;"></td>
+                        <td>Robin III</td>
+                        <td>Red Robin</td>
+                        <td>43.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/334-huntress.jpg" alt="Huntress képe" style="max-height: 50px;"></td>
+                        <td>Batgirl III</td>
+                        <td>Huntress</td>
+                        <td>43.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/84-bill-harken.jpg" alt="Bill Harken képe" style="max-height: 50px;"></td>
+                        <td>SyFy</td>
+                        <td>Bill Harken</td>
+                        <td>43.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/24-angel.jpg" alt="Angel képe" style="max-height: 50px;"></td>
+                        <td>Archangel</td>
+                        <td>Angel</td>
+                        <td>42.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/562-robin-ii.jpg" alt="Robin II képe" style="max-height: 50px;"></td>
+                        <td>Red Hood</td>
+                        <td>Robin II</td>
+                        <td>42.3</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/654-tempest.jpg" alt="Tempest képe" style="max-height: 50px;"></td>
+                        <td>Angel Salvadore</td>
+                        <td>Tempest</td>
+                        <td>41.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/135-box-iv.jpg" alt="Box IV képe" style="max-height: 50px;"></td>
+                        <td>Gemini V</td>
+                        <td>Box IV</td>
+                        <td>40.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/68-batgirl-vi.jpg" alt="Batgirl VI képe" style="max-height: 50px;"></td>
+                        <td>Spoiler</td>
+                        <td>Batgirl VI</td>
+                        <td>39.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/203-darkman.jpg" alt="Darkman képe" style="max-height: 50px;"></td>
+                        <td>Universal Studios</td>
+                        <td>Darkman</td>
+                        <td>39.5</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/30-ant-man.jpg" alt="Ant-Man képe" style="max-height: 50px;"></td>
+                        <td>Giant-Man</td>
+                        <td>Ant-Man</td>
+                        <td>38.8</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/505-oracle.jpg" alt="Oracle képe" style="max-height: 50px;"></td>
+                        <td>Batgirl</td>
+                        <td>Oracle</td>
+                        <td>38.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/442-meltdown.jpg" alt="Meltdown képe" style="max-height: 50px;"></td>
+                        <td>Boom-Boom</td>
+                        <td>Meltdown</td>
+                        <td>38.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/130-boom-boom.jpg" alt="Boom-Boom képe" style="max-height: 50px;"></td>
+                        <td>Meltdown</td>
+                        <td>Boom-Boom</td>
+                        <td>37.2</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/364-jim-powell.jpg" alt="Jim Powell képe" style="max-height: 50px;"></td>
+                        <td>ABC Studios</td>
+                        <td>Jim Powell</td>
+                        <td>37.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/26-angel-salvadore.jpg" alt="Angel Salvadore képe" style="max-height: 50px;"></td>
+                        <td>Tempest</td>
+                        <td>Angel Salvadore</td>
+                        <td>36.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/327-hit-girl.jpg" alt="Hit-Girl képe" style="max-height: 50px;"></td>
+                        <td>Icon Comics</td>
+                        <td>Hit-Girl</td>
+                        <td>34.0</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/154-captain-hindsight.jpg" alt="Captain Hindsight képe" style="max-height: 50px;"></td>
+                        <td>South Park</td>
+                        <td>Captain Hindsight</td>
+                        <td>29.7</td>
+                    </tr>
+                    <tr>
+                        <td><img src="https://cdn.jsdelivr.net/gh/akabab/superhero-api@0.3.0/api/images/xs/726-yellowjacket.jpg" alt="Yellowjacket képe" style="max-height: 50px;"></td>
+                        <td>Ant-Man</td>
+                        <td>Yellowjacket</td>
+                        <td>27.3</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
