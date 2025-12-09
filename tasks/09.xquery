@@ -50,8 +50,7 @@ return
               group by $publisher := $h_group?biography?publisher
               where $publisher ne ""
               let $max_rank := fn:max($h_group?rank)
-              
-              (: JAVÍTOTT RÉSZ: Rendezés a csoport (kiadó) maximális rankja szerint CSÖKKENŐBEN. :)
+
               order by $max_rank descending, $publisher ascending 
               
               return
