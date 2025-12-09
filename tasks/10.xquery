@@ -81,33 +81,21 @@ return
                       else "Nincs kép"
                     }
                   </td>
-                  
-                  
                   <td data-order="{xs:integer($powerstats?intelligence)}">
                     {$powerstats?intelligence} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?intelligence)))})
                   </td>
-                  
-                 
                   <td data-order="{xs:integer($powerstats?strength)}">
                     {$powerstats?strength} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?strength)))})
                   </td>
-                  
-                  
                   <td data-order="{xs:integer($powerstats?speed)}">
                     {$powerstats?speed} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?speed)))})
                   </td>
-                  
-                  
                   <td data-order="{xs:integer($powerstats?durability)}">
                     {$powerstats?durability} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?durability)))})
                   </td>
-                  
-                  
                   <td data-order="{xs:integer($powerstats?power)}">
                     {$powerstats?power} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?power)))})
                   </td>
-                  
-                  
                   <td data-order="{xs:integer($powerstats?combat)}">
                     {$powerstats?combat} ({local:render-stars(local:stat-to-stars(xs:integer($powerstats?combat)))})
                   </td>
@@ -115,14 +103,10 @@ return
             }
           </tbody>
         </table>
-        
       </div>
-      
-      
       <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
       <script type="text/javascript" src="https://cdn.datatables.net/2.0.7/js/jquery.dataTables.min.js"></script>
       <script src="https://cdn.datatables.net/v/dt/dt-2.3.5/datatables.min.js" integrity="sha384-qH0inyYSCOpaLgM/WSarLVnq0ULwworkGFzUI+E6bpx0DUCIsJePT0TRDnLnkcU1" crossorigin="anonymous"></script>
-    
       <script>
           <![CDATA[
               $(document).ready(function() {
